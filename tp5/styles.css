@@ -1,0 +1,78 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+}
+
+/* Ejercicio 1: Modelo de Caja */
+#modelo-caja {
+  margin-bottom: 40px;
+}
+
+.box {
+  width: 200px;
+  height: 100px;
+  padding: 20px;
+  border: 5px solid #333;
+  margin: 10px;
+  background-color: lightblue;
+  display: inline-block;
+}
+
+.content-box {
+  box-sizing: content-box;
+}
+
+.border-box {
+  box-sizing: border-box;
+  background-color: lightgreen;
+}
+
+/* Ejercicio 2: Posicionamiento */
+#posicionamiento {
+  position: relative;
+  height: 300px;
+  border: 1px dashed #aaa;
+  margin-bottom: 40px;
+}
+
+.static {
+  position: static;
+  background-color: #f8c291;
+  padding: 10px;
+}
+
+.relative {
+  position: relative;
+  top: 20px;
+  left: 20px;
+  background-color: #f6e58d;
+  padding: 10px;
+}
+
+.absolute {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #7ed6df;
+  padding: 10px;
+}
+
+.fixed {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background-color: #e056fd;
+  padding: 10px;
+  color: white;
+}
+
+/* Ejercicio 3: Google Fonts */
+.titulo-google {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+}
+
+.texto-google {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+}

@@ -1,0 +1,166 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f9f9f9;
+}
+
+.ejercicio {
+  margin-bottom: 50px;
+}
+
+/* Ejercicio 1: Caja Decorativa Animada */
+.caja-animada {
+  position: relative;
+  width: 200px;
+  height: 150px;
+  background-color: #3498db;
+  color: white;
+  text-align: center;
+  line-height: 150px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.caja-animada::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  width: 100%;
+  height: 100%;
+  border: 4px solid #e74c3c;
+  animation: bordeCambiante 3s infinite alternate;
+}
+
+@keyframes bordeCambiante {
+  0% {
+    transform: scale(1);
+    border-color: #e74c3c;
+  }
+  100% {
+    transform: scale(1.1);
+    border-color: #f1c40f;
+  }
+}
+
+/* Ejercicio 2: Botón con Efecto de Brillo */
+.boton-brillo {
+  position: relative;
+  padding: 15px 30px;
+  background: #2ecc71;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.boton-brillo::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.4);
+  transform: skewX(-20deg);
+}
+
+.boton-brillo:hover::after {
+  animation: brillo 1s ease forwards;
+}
+
+@keyframes brillo {
+  0% {
+    left: -75%;
+    opacity: 0;
+  }
+  50% {
+    left: 50%;
+    opacity: 1;
+  }
+  100% {
+    left: 130%;
+    opacity: 0;
+  }
+}
+
+/* Ejercicio 3: Mensaje Emergente Animado */
+.mensaje-emergente {
+  position: relative;
+  font-size: 18px;
+  background: #f39c12;
+  color: white;
+  padding: 15px;
+  width: fit-content;
+  margin-top: 20px;
+}
+
+.mensaje-emergente::after {
+  content: "🔔";
+  position: absolute;
+  right: -30px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  animation: notificacion 3s infinite;
+}
+
+@keyframes notificacion {
+  0% {
+    right: -30px;
+    opacity: 0;
+  }
+  50% {
+    right: -10px;
+    opacity: 1;
+  }
+  100% {
+    right: -30px;
+    opacity: 0;
+  }
+}
+
+/* Ejercicio 4: Tarjeta Informativa Interactiva */
+.tarjeta-info {
+  position: relative;
+  padding: 20px;
+  border: 2px solid #7f8c8d;
+  background-color: #ecf0f1;
+  width: 250px;
+}
+
+.tarjeta-info::before {
+  content: "INFO";
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  background: #8e44ad;
+  color: white;
+  padding: 5px 10px;
+  font-size: 14px;
+  animation: pulse 1.5s infinite ease-in-out;
+  transform-origin: center;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

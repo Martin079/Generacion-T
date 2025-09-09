@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulario de Prestadores</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <section class="formulario">
+    <h1>Registro de Prestadores de Servicios</h1>
+
+    <!-- Ejercicio 1, 2 y 3 integrados -->
+    <form action="https://formspree.io/f/tu-id-aqui" method="POST">
+      
+      <!-- Datos personales -->
+      <fieldset>
+        <legend>Datos personales</legend>
+
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" required minlength="3" />
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" pattern="[0-9]{10}" placeholder="Ej: 1123456789" required />
+      </fieldset>
+
+      <!-- Servicio ofrecido -->
+      <fieldset>
+        <legend>Información del servicio</legend>
+
+        <label for="tipo-servicio">Tipo de servicio:</label>
+        <select id="tipo-servicio" name="tipo-servicio" required>
+          <option value="">-- Seleccione --</option>
+          <option value="electricidad">Electricidad</option>
+          <option value="plomeria">Plomería</option>
+          <option value="jardineria">Jardinería</option>
+          <option value="otro">Otro</option>
+        </select>
+
+        <label for="experiencia">Años de experiencia:</label>
+        <input type="number" id="experiencia" name="experiencia" min="0" max="50" required />
+
+        <label for="documentacion">Documentación adicional:</label>
+        <input type="file" id="documentacion" name="documentacion" />
+      </fieldset>
+
+      <!-- Mensaje -->
+      <fieldset>
+        <legend>Mensaje adicional</legend>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Describa brevemente su experiencia o servicios."></textarea>
+      </fieldset>
+
+      <button type="submit">Enviar solicitud</button>
+    </form>
+  </section>
+
+</body>
+</html>

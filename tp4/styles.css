@@ -1,0 +1,110 @@
+#especial { background-color: lightblue; }
+div#especial { background-color: lightgreen; }
+.contenedor > #especial { background-color: lightcoral; }
+*[id="especial"] { background-color: lightgoldenrodyellow; }
+div[class][id="especial"] { background-color: lightpink; }
+
+.lista-items li:nth-child(even) {
+  background-color: #e0e0e0;
+}
+
+p::first-letter {
+  font-size: 2em;
+  color: darkred;
+}
+button:hover {
+  background-color: #444;
+  color: white;
+}
+input:focus {
+  outline: 2px solid blue;
+}
+::selection {
+  background-color: yellow;
+  color: black;
+}
+input:checked + label {
+  color: green;
+}
+button:active {
+  transform: scale(0.95);
+  background-color: #222;
+}
+
+.destacado {
+  color: darkorange;
+}
+
+section p:first-of-type {
+  font-weight: bold;
+}
+
+div > div {
+  border: 1px solid black;
+}
+
+.lista-ordenada li:last-child {
+  font-size: 1.3em;
+}
+
+a:not([target="_blank"]) {
+  text-decoration: underline;
+}
+
+article p {
+  line-height: 1.8;
+}
+
+h2:has(span) {
+  color: teal;
+}
+
+img[alt] {
+  border: 2px solid #333;
+}
+
+.lista-desordenada li:nth-child(3) {
+  font-style: italic;
+}
+
+table tr:nth-child(odd) {
+  background-color: #f9f9f9;
+}
+
+.clase1.clase2 {
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+button:hover {
+  background-color: steelblue;
+  color: white;
+}
+
+form input[type="text"] {
+  border: 2px dashed gray;
+}
+
+h3 + p {
+  color: purple;
+}
+
+a:visited {
+  opacity: 0.6;
+}
+
+p strong {
+  color: crimson;
+}
+
+input:disabled {
+  background-color: #ccc;
+  color: #666;
+}
+
+nav li {
+  margin-bottom: 10px;
+}
+
+[class*="importante"] {
+  font-weight: bold;
+}
